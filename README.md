@@ -1,7 +1,7 @@
 # Type by Mul — portfolio
 
 Public portfolio page for Type by Mul, an independent type studio from Indonesia.
-First release: Mul Display (Regular + Bold), submitted to Creative Market and under review.
+First release: Mul Display (Regular + Bold), submitted to Creative Fabrica and under review.
 
 Contact: antoowijaya85@gmail.com
 
